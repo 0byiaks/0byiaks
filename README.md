@@ -132,14 +132,6 @@ I build production-grade environments across AWS and Azure using Infrastructure 
 <p>⭐ 0 &nbsp; 🍴 0 &nbsp; 💻 JavaScript</p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/0byiaks/Cloud-Operations-Platform">Cloud-Operations-Platform</a></h4>
-<p>AWS infrastructure simulating a real DevOps environment. Web hosting, IaC, CI/CD, monitoring, and operational runbooks.</p>
-<p>⭐ 0 &nbsp; 🍴 0 &nbsp; 💻 HCL</p>
-</td>
-<td width="50%"></td>
-</tr>
 </table>
 <!--END_SECTION:projects-->
 
